@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Memorizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Word Memorizer</h1>
+            <div class="chapter-selector">
+                <button class="chapter-btn" data-chapter="1-10">Chapters 1-10</button>
+                <button class="chapter-btn" data-chapter="11-20">Chapters 11-20</button>
+                <button class="chapter-btn" data-chapter="21-30">Chapters 21-30</button>
+            </div>
+        </header>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Progress:</span>
+                <span class="stat-value" id="progress">0/0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Score:</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Accuracy:</span>
+                <span class="stat-value" id="accuracy">0%</span>
+            </div>
+        </div>
+
+        <div class="quiz-container" id="quizContainer">
+            <div class="word-display" id="wordDisplay">
+                <h2>Select a chapter to begin</h2>
+            </div>
+
+            <div class="options-container" id="optionsContainer">
+                <!-- Options will be dynamically generated -->
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <div class="controls">
+                <button class="btn btn-secondary" id="nextBtn" disabled>Next Word</button>
+                <button class="btn btn-primary" id="resetBtn">Reset Progress</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
